@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		181FCBB92E90DAC600393832 /* Tabbarviewcontroller.swift in Sources */ = {isa = PBXBuildFile; fileRef = 181FCBB82E90DAB200393832 /* Tabbarviewcontroller.swift */; };
 		1834C9AE2C5D38A60069BDA5 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1834C9AD2C5D38A60069BDA5 /* AppDelegate.swift */; };
 		1834C9B02C5D38A60069BDA5 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1834C9AF2C5D38A60069BDA5 /* SceneDelegate.swift */; };
 		1834C9B22C5D38A60069BDA5 /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1834C9B12C5D38A60069BDA5 /* HomeViewController.swift */; };
@@ -15,26 +16,71 @@
 		1834C9BA2C5D38A80069BDA5 /* Base in Resources */ = {isa = PBXBuildFile; fileRef = 1834C9B92C5D38A80069BDA5 /* Base */; };
 		1834C9C22C5E2EB70069BDA5 /* LoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1834C9C12C5E2EB70069BDA5 /* LoginViewController.swift */; };
 		1834C9C42C5E2F050069BDA5 /* SignupViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1834C9C32C5E2F050069BDA5 /* SignupViewController.swift */; };
-		1834C9C62C5E6F170069BDA5 /* CategoriesCollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1834C9C52C5E6F170069BDA5 /* CategoriesCollectionViewCell.swift */; };
-		1834C9C82C5E71130069BDA5 /* Category.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1834C9C72C5E71130069BDA5 /* Category.swift */; };
-		1834C9CA2C5E74370069BDA5 /* ImageCollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1834C9C92C5E74370069BDA5 /* ImageCollectionViewCell.swift */; };
-		1834C9CC2C5E7A9A0069BDA5 /* ProductViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1834C9CB2C5E7A9A0069BDA5 /* ProductViewController.swift */; };
-		1834C9CE2C5E7D6B0069BDA5 /* ProductData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1834C9CD2C5E7D6B0069BDA5 /* ProductData.swift */; };
-		1834C9D02C5E80DC0069BDA5 /* ProductTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1834C9CF2C5E80DC0069BDA5 /* ProductTableViewCell.swift */; };
-		1834C9D22C5E90250069BDA5 /* ProductDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1834C9D12C5E90250069BDA5 /* ProductDetailViewController.swift */; };
-		1834C9D42C5E9C570069BDA5 /* CartViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1834C9D32C5E9C570069BDA5 /* CartViewController.swift */; };
-		1834C9D62C5E9C900069BDA5 /* CartTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1834C9D52C5E9C900069BDA5 /* CartTableViewCell.swift */; };
-		1834C9D82C5E9CC20069BDA5 /* CartData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1834C9D72C5E9CC20069BDA5 /* CartData.swift */; };
-		1834C9DA2C5E9F120069BDA5 /* ProfileViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1834C9D92C5E9F120069BDA5 /* ProfileViewController.swift */; };
-		1834C9DC2C5E9FB80069BDA5 /* AddressViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1834C9DB2C5E9FB80069BDA5 /* AddressViewController.swift */; };
-		1834C9DE2C5EA3C30069BDA5 /* ForgotPasswordViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1834C9DD2C5EA3C30069BDA5 /* ForgotPasswordViewController.swift */; };
-		1834C9E02C5EA5610069BDA5 /* OTPViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1834C9DF2C5EA5610069BDA5 /* OTPViewController.swift */; };
-		1834C9E22C5EA8CF0069BDA5 /* NewPasswordViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1834C9E12C5EA8CF0069BDA5 /* NewPasswordViewController.swift */; };
 		1834C9E42C5F70E30069BDA5 /* LaunchViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1834C9E32C5F70E30069BDA5 /* LaunchViewController.swift */; };
-		18F8071A2C6A1FD6006005F1 /* ConformOrderViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18F807192C6A1FD6006005F1 /* ConformOrderViewController.swift */; };
+		184B24122DFDD0FB00B928A1 /* AdminCategoryViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 184B24112DFDD0EB00B928A1 /* AdminCategoryViewController.swift */; };
+		184B24142DFDD11700B928A1 /* AdminCategoryDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 184B24132DFDD10400B928A1 /* AdminCategoryDetailViewController.swift */; };
+		184B24162DFDD12F00B928A1 /* AdminAddCategoryViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 184B24152DFDD12200B928A1 /* AdminAddCategoryViewController.swift */; };
+		185C80452E1127FE008B6C03 /* AdminLoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 185C80442E1127F1008B6C03 /* AdminLoginViewController.swift */; };
+		185C80472E11954B008B6C03 /* VendorLoginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 185C80462E11953E008B6C03 /* VendorLoginViewController.swift */; };
+		185C80492E119A07008B6C03 /* VendorStoreInfoPageViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 185C80482E1199F6008B6C03 /* VendorStoreInfoPageViewController.swift */; };
+		185F35522E140B4E00271202 /* VendorProfileViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 185F35512E140B3F00271202 /* VendorProfileViewController.swift */; };
+		185F35542E140C4500271202 /* VendorOrdersViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 185F35532E140C3800271202 /* VendorOrdersViewController.swift */; };
+		185F35562E140EFF00271202 /* VendorOrderDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 185F35552E140EFB00271202 /* VendorOrderDetailViewController.swift */; };
+		187A5E522E93BF7000E7BC49 /* VendorSignupViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 187A5E512E93BF5D00E7BC49 /* VendorSignupViewController.swift */; };
+		187C5D602E0176F300036C59 /* AdminVendorViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 187C5D5F2E0176E300036C59 /* AdminVendorViewController.swift */; };
+		187C5D622E0179DB00036C59 /* VendorDashboardViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 187C5D612E0179CD00036C59 /* VendorDashboardViewController.swift */; };
+		187C5D642E017D2E00036C59 /* VendorProductViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 187C5D632E017D2300036C59 /* VendorProductViewController.swift */; };
+		1881ADF32EB7A7DF009FB16E /* VendorPhoneAuthViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1881ADF22EB7A7CE009FB16E /* VendorPhoneAuthViewController.swift */; };
+		1881ADF52EB7AFB3009FB16E /* ForgotPasswordViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1881ADF42EB7AFB3009FB16E /* ForgotPasswordViewController.swift */; };
+		1881ADF72EB7AFE8009FB16E /* VendorForgotPasswordViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1881ADF62EB7AFD5009FB16E /* VendorForgotPasswordViewController.swift */; };
+		18903B112E13C2A70063C981 /* RazorpayCheckout in Frameworks */ = {isa = PBXBuildFile; productRef = 18903B102E13C2A70063C981 /* RazorpayCheckout */; };
+		1890FDBD2DFAA36300F23E24 /* AdminDashboardViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1890FDBC2DFAA35200F23E24 /* AdminDashboardViewController.swift */; };
+		1890FDBF2DFADB1000F23E24 /* AdminProductsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1890FDBE2DFADAF900F23E24 /* AdminProductsViewController.swift */; };
+		1890FDC12DFADE2A00F23E24 /* AdminProductDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1890FDC02DFADE1A00F23E24 /* AdminProductDetailViewController.swift */; };
+		1890FDC32DFAE0ED00F23E24 /* AdminAddProductsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1890FDC22DFAE0D800F23E24 /* AdminAddProductsViewController.swift */; };
+		18A931F82E96512D0068588F /* AdminAdduserViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18A931F72E9651230068588F /* AdminAdduserViewController.swift */; };
+		18B81CAF2E155C5E00009395 /* FeedbackViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18B81CAE2E155C5100009395 /* FeedbackViewController.swift */; };
+		18B81CB12E155FB100009395 /* ReferFriendViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18B81CB02E155FA100009395 /* ReferFriendViewController.swift */; };
+		18B81CB32E155FFE00009395 /* AboutViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18B81CB22E155FF300009395 /* AboutViewController.swift */; };
+		18B90F0B2E123325004E58E5 /* YPImagePicker in Frameworks */ = {isa = PBXBuildFile; productRef = 18B90F0A2E123325004E58E5 /* YPImagePicker */; };
+		18B90F102E125DB5004E58E5 /* VendorStoreRegViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18B90F0F2E125DA1004E58E5 /* VendorStoreRegViewController.swift */; };
+		18B90F122E126693004E58E5 /* VendorBankregViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18B90F112E126682004E58E5 /* VendorBankregViewController.swift */; };
+		18B90F142E126784004E58E5 /* VendorBussinessregViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18B90F132E126771004E58E5 /* VendorBussinessregViewController.swift */; };
+		18BF43412DF9C3F700D4278A /* RazorpayCheckout in Frameworks */ = {isa = PBXBuildFile; productRef = 18BF43402DF9C3F700D4278A /* RazorpayCheckout */; };
+		18CCA1432E03F1D8009BB96D /* VendorAddProductViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18CCA1422E03F1C7009BB96D /* VendorAddProductViewController.swift */; };
+		18D220C02E02C29300F0D1E1 /* ProfileViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D220AC2E02C29300F0D1E1 /* ProfileViewController.swift */; };
+		18D220C12E02C29300F0D1E1 /* OfferBannerCollectionCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D220A02E02C29300F0D1E1 /* OfferBannerCollectionCell.swift */; };
+		18D220C22E02C29300F0D1E1 /* PhoneAuthViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D220AA2E02C29300F0D1E1 /* PhoneAuthViewController.swift */; };
+		18D220C32E02C29300F0D1E1 /* OrdersCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D220B42E02C29300F0D1E1 /* OrdersCell.swift */; };
+		18D220C42E02C29300F0D1E1 /* AddressTableViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D220B92E02C29300F0D1E1 /* AddressTableViewCell.swift */; };
+		18D220C52E02C29300F0D1E1 /* OrderVerifyViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D220B52E02C29300F0D1E1 /* OrderVerifyViewController.swift */; };
+		18D220C62E02C29300F0D1E1 /* ProductViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D220A42E02C29300F0D1E1 /* ProductViewController.swift */; };
+		18D220C72E02C29300F0D1E1 /* AddAddressViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D220B82E02C29300F0D1E1 /* AddAddressViewController.swift */; };
+		18D220C82E02C29300F0D1E1 /* ImageCollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D220A22E02C29300F0D1E1 /* ImageCollectionViewCell.swift */; };
+		18D220C92E02C29300F0D1E1 /* Category.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D220A32E02C29300F0D1E1 /* Category.swift */; };
+		18D220CA2E02C29300F0D1E1 /* EndViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D220BD2E02C29300F0D1E1 /* EndViewController.swift */; };
+		18D220CB2E02C29300F0D1E1 /* CategoriesCollectionViewCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D2209F2E02C29300F0D1E1 /* CategoriesCollectionViewCell.swift */; };
+		18D220CC2E02C29300F0D1E1 /* WishListViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D220AD2E02C29300F0D1E1 /* WishListViewController.swift */; };
+		18D220CD2E02C29300F0D1E1 /* RandomProductsCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D220A12E02C29300F0D1E1 /* RandomProductsCell.swift */; };
+		18D220CE2E02C29300F0D1E1 /* CartViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D220A82E02C29300F0D1E1 /* CartViewController.swift */; };
+		18D220D02E02C29300F0D1E1 /* ProductDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D220A72E02C29300F0D1E1 /* ProductDetailViewController.swift */; };
+		18D220D12E02C29300F0D1E1 /* ProductData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D220A52E02C29300F0D1E1 /* ProductData.swift */; };
+		18D220D22E02C29300F0D1E1 /* AddressViewViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D220B72E02C29300F0D1E1 /* AddressViewViewController.swift */; };
+		18D220D52E02C29300F0D1E1 /* OrdersData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D220B62E02C29300F0D1E1 /* OrdersData.swift */; };
+		18D220D62E02C29300F0D1E1 /* OrderStatusViiewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D220B22E02C29300F0D1E1 /* OrderStatusViiewController.swift */; };
+		18D220D72E02C29300F0D1E1 /* OrdersViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D220B02E02C29300F0D1E1 /* OrdersViewController.swift */; };
+		18D220DB2E02C29300F0D1E1 /* OrderDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D220B12E02C29300F0D1E1 /* OrderDetailViewController.swift */; };
+		18D220DC2E02C29300F0D1E1 /* PaymentOptionsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18D220B32E02C29300F0D1E1 /* PaymentOptionsViewController.swift */; };
+		18E48DE62E005EC200A773C2 /* AdminSubCategoryViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18E48DE52E005EB500A773C2 /* AdminSubCategoryViewController.swift */; };
+		18E48DE82E00612000A773C2 /* AdminAddSubCategoryViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18E48DE72E00611200A773C2 /* AdminAddSubCategoryViewController.swift */; };
+		18E48DEA2E0063C200A773C2 /* AdminSubCategoryDetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18E48DE92E0063B300A773C2 /* AdminSubCategoryDetailViewController.swift */; };
+		18EDB2252E92D1A3002969D9 /* AdminUsersViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18EDB2242E92D19A002969D9 /* AdminUsersViewController.swift */; };
+		18F03A082EB5FC2600EE9292 /* ApiConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18F03A072EB5FC1100EE9292 /* ApiConfig.swift */; };
+		18F376C62E938C69004B4EEC /* EditProfileViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18F376C52E938C55004B4EEC /* EditProfileViewController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		181FCBB82E90DAB200393832 /* Tabbarviewcontroller.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Tabbarviewcontroller.swift; sourceTree = "<group>"; };
 		1834C9AA2C5D38A60069BDA5 /* Maligaijamaan.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Maligaijamaan.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		1834C9AD2C5D38A60069BDA5 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		1834C9AF2C5D38A60069BDA5 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
@@ -42,26 +88,67 @@
 		1834C9B42C5D38A60069BDA5 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		1834C9B62C5D38A80069BDA5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		1834C9B92C5D38A80069BDA5 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
-		1834C9BB2C5D38A80069BDA5 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		1834C9BB2C5D38A80069BDA5 /* Info.plist */ = {isa = PBXFileReference; explicitFileType = text.xml; path = Info.plist; sourceTree = "<group>"; };
 		1834C9C12C5E2EB70069BDA5 /* LoginViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewController.swift; sourceTree = "<group>"; };
 		1834C9C32C5E2F050069BDA5 /* SignupViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignupViewController.swift; sourceTree = "<group>"; };
-		1834C9C52C5E6F170069BDA5 /* CategoriesCollectionViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoriesCollectionViewCell.swift; sourceTree = "<group>"; };
-		1834C9C72C5E71130069BDA5 /* Category.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Category.swift; sourceTree = "<group>"; };
-		1834C9C92C5E74370069BDA5 /* ImageCollectionViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageCollectionViewCell.swift; sourceTree = "<group>"; };
-		1834C9CB2C5E7A9A0069BDA5 /* ProductViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductViewController.swift; sourceTree = "<group>"; };
-		1834C9CD2C5E7D6B0069BDA5 /* ProductData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductData.swift; sourceTree = "<group>"; };
-		1834C9CF2C5E80DC0069BDA5 /* ProductTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductTableViewCell.swift; sourceTree = "<group>"; };
-		1834C9D12C5E90250069BDA5 /* ProductDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductDetailViewController.swift; sourceTree = "<group>"; };
-		1834C9D32C5E9C570069BDA5 /* CartViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartViewController.swift; sourceTree = "<group>"; };
-		1834C9D52C5E9C900069BDA5 /* CartTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartTableViewCell.swift; sourceTree = "<group>"; };
-		1834C9D72C5E9CC20069BDA5 /* CartData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartData.swift; sourceTree = "<group>"; };
-		1834C9D92C5E9F120069BDA5 /* ProfileViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewController.swift; sourceTree = "<group>"; };
-		1834C9DB2C5E9FB80069BDA5 /* AddressViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddressViewController.swift; sourceTree = "<group>"; };
-		1834C9DD2C5EA3C30069BDA5 /* ForgotPasswordViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForgotPasswordViewController.swift; sourceTree = "<group>"; };
-		1834C9DF2C5EA5610069BDA5 /* OTPViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OTPViewController.swift; sourceTree = "<group>"; };
-		1834C9E12C5EA8CF0069BDA5 /* NewPasswordViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewPasswordViewController.swift; sourceTree = "<group>"; };
 		1834C9E32C5F70E30069BDA5 /* LaunchViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchViewController.swift; sourceTree = "<group>"; };
-		18F807192C6A1FD6006005F1 /* ConformOrderViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConformOrderViewController.swift; sourceTree = "<group>"; };
+		184B24112DFDD0EB00B928A1 /* AdminCategoryViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminCategoryViewController.swift; sourceTree = "<group>"; };
+		184B24132DFDD10400B928A1 /* AdminCategoryDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminCategoryDetailViewController.swift; sourceTree = "<group>"; };
+		184B24152DFDD12200B928A1 /* AdminAddCategoryViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminAddCategoryViewController.swift; sourceTree = "<group>"; };
+		185C80442E1127F1008B6C03 /* AdminLoginViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminLoginViewController.swift; sourceTree = "<group>"; };
+		185C80462E11953E008B6C03 /* VendorLoginViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VendorLoginViewController.swift; sourceTree = "<group>"; };
+		185C80482E1199F6008B6C03 /* VendorStoreInfoPageViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VendorStoreInfoPageViewController.swift; sourceTree = "<group>"; };
+		185F35512E140B3F00271202 /* VendorProfileViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VendorProfileViewController.swift; sourceTree = "<group>"; };
+		185F35532E140C3800271202 /* VendorOrdersViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VendorOrdersViewController.swift; sourceTree = "<group>"; };
+		185F35552E140EFB00271202 /* VendorOrderDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VendorOrderDetailViewController.swift; sourceTree = "<group>"; };
+		187A5E512E93BF5D00E7BC49 /* VendorSignupViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VendorSignupViewController.swift; sourceTree = "<group>"; };
+		187C5D5F2E0176E300036C59 /* AdminVendorViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminVendorViewController.swift; sourceTree = "<group>"; };
+		187C5D612E0179CD00036C59 /* VendorDashboardViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VendorDashboardViewController.swift; sourceTree = "<group>"; };
+		187C5D632E017D2300036C59 /* VendorProductViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VendorProductViewController.swift; sourceTree = "<group>"; };
+		1881ADF22EB7A7CE009FB16E /* VendorPhoneAuthViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VendorPhoneAuthViewController.swift; sourceTree = "<group>"; };
+		1881ADF42EB7AFB3009FB16E /* ForgotPasswordViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForgotPasswordViewController.swift; sourceTree = "<group>"; };
+		1881ADF62EB7AFD5009FB16E /* VendorForgotPasswordViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VendorForgotPasswordViewController.swift; sourceTree = "<group>"; };
+		1890FDBC2DFAA35200F23E24 /* AdminDashboardViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminDashboardViewController.swift; sourceTree = "<group>"; };
+		1890FDBE2DFADAF900F23E24 /* AdminProductsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminProductsViewController.swift; sourceTree = "<group>"; };
+		1890FDC02DFADE1A00F23E24 /* AdminProductDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminProductDetailViewController.swift; sourceTree = "<group>"; };
+		1890FDC22DFAE0D800F23E24 /* AdminAddProductsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminAddProductsViewController.swift; sourceTree = "<group>"; };
+		18A931F72E9651230068588F /* AdminAdduserViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminAdduserViewController.swift; sourceTree = "<group>"; };
+		18B81CAE2E155C5100009395 /* FeedbackViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedbackViewController.swift; sourceTree = "<group>"; };
+		18B81CB02E155FA100009395 /* ReferFriendViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReferFriendViewController.swift; sourceTree = "<group>"; };
+		18B81CB22E155FF300009395 /* AboutViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutViewController.swift; sourceTree = "<group>"; };
+		18B90F0F2E125DA1004E58E5 /* VendorStoreRegViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VendorStoreRegViewController.swift; sourceTree = "<group>"; };
+		18B90F112E126682004E58E5 /* VendorBankregViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VendorBankregViewController.swift; sourceTree = "<group>"; };
+		18B90F132E126771004E58E5 /* VendorBussinessregViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VendorBussinessregViewController.swift; sourceTree = "<group>"; };
+		18CCA1422E03F1C7009BB96D /* VendorAddProductViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VendorAddProductViewController.swift; sourceTree = "<group>"; };
+		18D2209F2E02C29300F0D1E1 /* CategoriesCollectionViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoriesCollectionViewCell.swift; sourceTree = "<group>"; };
+		18D220A02E02C29300F0D1E1 /* OfferBannerCollectionCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfferBannerCollectionCell.swift; sourceTree = "<group>"; };
+		18D220A12E02C29300F0D1E1 /* RandomProductsCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RandomProductsCell.swift; sourceTree = "<group>"; };
+		18D220A22E02C29300F0D1E1 /* ImageCollectionViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageCollectionViewCell.swift; sourceTree = "<group>"; };
+		18D220A32E02C29300F0D1E1 /* Category.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Category.swift; sourceTree = "<group>"; };
+		18D220A42E02C29300F0D1E1 /* ProductViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductViewController.swift; sourceTree = "<group>"; };
+		18D220A52E02C29300F0D1E1 /* ProductData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductData.swift; sourceTree = "<group>"; };
+		18D220A72E02C29300F0D1E1 /* ProductDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductDetailViewController.swift; sourceTree = "<group>"; };
+		18D220A82E02C29300F0D1E1 /* CartViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartViewController.swift; sourceTree = "<group>"; };
+		18D220AA2E02C29300F0D1E1 /* PhoneAuthViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneAuthViewController.swift; sourceTree = "<group>"; };
+		18D220AC2E02C29300F0D1E1 /* ProfileViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewController.swift; sourceTree = "<group>"; };
+		18D220AD2E02C29300F0D1E1 /* WishListViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WishListViewController.swift; sourceTree = "<group>"; };
+		18D220B02E02C29300F0D1E1 /* OrdersViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrdersViewController.swift; sourceTree = "<group>"; };
+		18D220B12E02C29300F0D1E1 /* OrderDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrderDetailViewController.swift; sourceTree = "<group>"; };
+		18D220B22E02C29300F0D1E1 /* OrderStatusViiewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrderStatusViiewController.swift; sourceTree = "<group>"; };
+		18D220B32E02C29300F0D1E1 /* PaymentOptionsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaymentOptionsViewController.swift; sourceTree = "<group>"; };
+		18D220B42E02C29300F0D1E1 /* OrdersCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrdersCell.swift; sourceTree = "<group>"; };
+		18D220B52E02C29300F0D1E1 /* OrderVerifyViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrderVerifyViewController.swift; sourceTree = "<group>"; };
+		18D220B62E02C29300F0D1E1 /* OrdersData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OrdersData.swift; sourceTree = "<group>"; };
+		18D220B72E02C29300F0D1E1 /* AddressViewViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddressViewViewController.swift; sourceTree = "<group>"; };
+		18D220B82E02C29300F0D1E1 /* AddAddressViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddAddressViewController.swift; sourceTree = "<group>"; };
+		18D220B92E02C29300F0D1E1 /* AddressTableViewCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddressTableViewCell.swift; sourceTree = "<group>"; };
+		18D220BD2E02C29300F0D1E1 /* EndViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EndViewController.swift; sourceTree = "<group>"; };
+		18E48DE52E005EB500A773C2 /* AdminSubCategoryViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminSubCategoryViewController.swift; sourceTree = "<group>"; };
+		18E48DE72E00611200A773C2 /* AdminAddSubCategoryViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminAddSubCategoryViewController.swift; sourceTree = "<group>"; };
+		18E48DE92E0063B300A773C2 /* AdminSubCategoryDetailViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminSubCategoryDetailViewController.swift; sourceTree = "<group>"; };
+		18EDB2242E92D19A002969D9 /* AdminUsersViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AdminUsersViewController.swift; sourceTree = "<group>"; };
+		18F03A072EB5FC1100EE9292 /* ApiConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApiConfig.swift; sourceTree = "<group>"; };
+		18F376C52E938C55004B4EEC /* EditProfileViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditProfileViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -69,6 +156,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				18BF43412DF9C3F700D4278A /* RazorpayCheckout in Frameworks */,
+				18903B112E13C2A70063C981 /* RazorpayCheckout in Frameworks */,
+				18B90F0B2E123325004E58E5 /* YPImagePicker in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -94,34 +184,100 @@
 		1834C9AC2C5D38A60069BDA5 /* Maligaijamaan */ = {
 			isa = PBXGroup;
 			children = (
+				18D2209E2E02C22E00F0D1E1 /* User */,
+				187C5D5E2E0175FE00036C59 /* Vendor */,
 				1834C9AD2C5D38A60069BDA5 /* AppDelegate.swift */,
 				1834C9AF2C5D38A60069BDA5 /* SceneDelegate.swift */,
 				1834C9E32C5F70E30069BDA5 /* LaunchViewController.swift */,
-				1834C9C12C5E2EB70069BDA5 /* LoginViewController.swift */,
-				1834C9C32C5E2F050069BDA5 /* SignupViewController.swift */,
-				1834C9B12C5D38A60069BDA5 /* HomeViewController.swift */,
-				1834C9C52C5E6F170069BDA5 /* CategoriesCollectionViewCell.swift */,
-				1834C9C92C5E74370069BDA5 /* ImageCollectionViewCell.swift */,
-				1834C9C72C5E71130069BDA5 /* Category.swift */,
-				1834C9CB2C5E7A9A0069BDA5 /* ProductViewController.swift */,
-				1834C9CD2C5E7D6B0069BDA5 /* ProductData.swift */,
-				1834C9CF2C5E80DC0069BDA5 /* ProductTableViewCell.swift */,
-				1834C9D12C5E90250069BDA5 /* ProductDetailViewController.swift */,
-				1834C9D32C5E9C570069BDA5 /* CartViewController.swift */,
-				1834C9D52C5E9C900069BDA5 /* CartTableViewCell.swift */,
-				1834C9D72C5E9CC20069BDA5 /* CartData.swift */,
-				1834C9D92C5E9F120069BDA5 /* ProfileViewController.swift */,
-				1834C9DB2C5E9FB80069BDA5 /* AddressViewController.swift */,
-				1834C9DD2C5EA3C30069BDA5 /* ForgotPasswordViewController.swift */,
-				18F807192C6A1FD6006005F1 /* ConformOrderViewController.swift */,
-				1834C9DF2C5EA5610069BDA5 /* OTPViewController.swift */,
-				1834C9E12C5EA8CF0069BDA5 /* NewPasswordViewController.swift */,
+				18F03A072EB5FC1100EE9292 /* ApiConfig.swift */,
+				184B24102DFDCE0C00B928A1 /* Admin */,
 				1834C9B32C5D38A60069BDA5 /* Main.storyboard */,
 				1834C9B62C5D38A80069BDA5 /* Assets.xcassets */,
 				1834C9B82C5D38A80069BDA5 /* LaunchScreen.storyboard */,
 				1834C9BB2C5D38A80069BDA5 /* Info.plist */,
 			);
 			path = Maligaijamaan;
+			sourceTree = "<group>";
+		};
+		184B24102DFDCE0C00B928A1 /* Admin */ = {
+			isa = PBXGroup;
+			children = (
+				1890FDBC2DFAA35200F23E24 /* AdminDashboardViewController.swift */,
+				185C80442E1127F1008B6C03 /* AdminLoginViewController.swift */,
+				1890FDBE2DFADAF900F23E24 /* AdminProductsViewController.swift */,
+				187C5D5F2E0176E300036C59 /* AdminVendorViewController.swift */,
+				184B24112DFDD0EB00B928A1 /* AdminCategoryViewController.swift */,
+				184B24132DFDD10400B928A1 /* AdminCategoryDetailViewController.swift */,
+				18A931F72E9651230068588F /* AdminAdduserViewController.swift */,
+				184B24152DFDD12200B928A1 /* AdminAddCategoryViewController.swift */,
+				18E48DE52E005EB500A773C2 /* AdminSubCategoryViewController.swift */,
+				18E48DE92E0063B300A773C2 /* AdminSubCategoryDetailViewController.swift */,
+				18E48DE72E00611200A773C2 /* AdminAddSubCategoryViewController.swift */,
+				1890FDC02DFADE1A00F23E24 /* AdminProductDetailViewController.swift */,
+				1890FDC22DFAE0D800F23E24 /* AdminAddProductsViewController.swift */,
+				18EDB2242E92D19A002969D9 /* AdminUsersViewController.swift */,
+			);
+			path = Admin;
+			sourceTree = "<group>";
+		};
+		187C5D5E2E0175FE00036C59 /* Vendor */ = {
+			isa = PBXGroup;
+			children = (
+				187C5D612E0179CD00036C59 /* VendorDashboardViewController.swift */,
+				185C80462E11953E008B6C03 /* VendorLoginViewController.swift */,
+				185C80482E1199F6008B6C03 /* VendorStoreInfoPageViewController.swift */,
+				18B90F112E126682004E58E5 /* VendorBankregViewController.swift */,
+				18B90F0F2E125DA1004E58E5 /* VendorStoreRegViewController.swift */,
+				18B90F132E126771004E58E5 /* VendorBussinessregViewController.swift */,
+				187C5D632E017D2300036C59 /* VendorProductViewController.swift */,
+				1881ADF62EB7AFD5009FB16E /* VendorForgotPasswordViewController.swift */,
+				1881ADF22EB7A7CE009FB16E /* VendorPhoneAuthViewController.swift */,
+				185F35512E140B3F00271202 /* VendorProfileViewController.swift */,
+				185F35532E140C3800271202 /* VendorOrdersViewController.swift */,
+				185F35552E140EFB00271202 /* VendorOrderDetailViewController.swift */,
+				18CCA1422E03F1C7009BB96D /* VendorAddProductViewController.swift */,
+				187A5E512E93BF5D00E7BC49 /* VendorSignupViewController.swift */,
+			);
+			path = Vendor;
+			sourceTree = "<group>";
+		};
+		18D2209E2E02C22E00F0D1E1 /* User */ = {
+			isa = PBXGroup;
+			children = (
+				18D2209F2E02C29300F0D1E1 /* CategoriesCollectionViewCell.swift */,
+				18F376C52E938C55004B4EEC /* EditProfileViewController.swift */,
+				18D220A02E02C29300F0D1E1 /* OfferBannerCollectionCell.swift */,
+				18D220A12E02C29300F0D1E1 /* RandomProductsCell.swift */,
+				18D220A22E02C29300F0D1E1 /* ImageCollectionViewCell.swift */,
+				18D220A32E02C29300F0D1E1 /* Category.swift */,
+				18D220A42E02C29300F0D1E1 /* ProductViewController.swift */,
+				18B81CAE2E155C5100009395 /* FeedbackViewController.swift */,
+				18D220A52E02C29300F0D1E1 /* ProductData.swift */,
+				18D220A72E02C29300F0D1E1 /* ProductDetailViewController.swift */,
+				18D220A82E02C29300F0D1E1 /* CartViewController.swift */,
+				18D220AA2E02C29300F0D1E1 /* PhoneAuthViewController.swift */,
+				18D220AC2E02C29300F0D1E1 /* ProfileViewController.swift */,
+				18B81CB02E155FA100009395 /* ReferFriendViewController.swift */,
+				18B81CB22E155FF300009395 /* AboutViewController.swift */,
+				18D220AD2E02C29300F0D1E1 /* WishListViewController.swift */,
+				1881ADF42EB7AFB3009FB16E /* ForgotPasswordViewController.swift */,
+				18D220B02E02C29300F0D1E1 /* OrdersViewController.swift */,
+				18D220B12E02C29300F0D1E1 /* OrderDetailViewController.swift */,
+				18D220B22E02C29300F0D1E1 /* OrderStatusViiewController.swift */,
+				18D220B32E02C29300F0D1E1 /* PaymentOptionsViewController.swift */,
+				18D220B42E02C29300F0D1E1 /* OrdersCell.swift */,
+				18D220B52E02C29300F0D1E1 /* OrderVerifyViewController.swift */,
+				18D220B62E02C29300F0D1E1 /* OrdersData.swift */,
+				18D220B72E02C29300F0D1E1 /* AddressViewViewController.swift */,
+				18D220B82E02C29300F0D1E1 /* AddAddressViewController.swift */,
+				18D220B92E02C29300F0D1E1 /* AddressTableViewCell.swift */,
+				18D220BD2E02C29300F0D1E1 /* EndViewController.swift */,
+				1834C9C12C5E2EB70069BDA5 /* LoginViewController.swift */,
+				1834C9C32C5E2F050069BDA5 /* SignupViewController.swift */,
+				1834C9B12C5D38A60069BDA5 /* HomeViewController.swift */,
+				181FCBB82E90DAB200393832 /* Tabbarviewcontroller.swift */,
+			);
+			path = User;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -168,6 +324,10 @@
 				Base,
 			);
 			mainGroup = 1834C9A12C5D38A60069BDA5;
+			packageReferences = (
+				18BF433F2DF9C3F700D4278A /* XCRemoteSwiftPackageReference "razorpay-pod" */,
+				18B90F092E123325004E58E5 /* XCRemoteSwiftPackageReference "YPImagePicker" */,
+			);
 			productRefGroup = 1834C9AB2C5D38A60069BDA5 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -195,28 +355,70 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				1834C9C62C5E6F170069BDA5 /* CategoriesCollectionViewCell.swift in Sources */,
-				1834C9CE2C5E7D6B0069BDA5 /* ProductData.swift in Sources */,
+				18E48DE82E00612000A773C2 /* AdminAddSubCategoryViewController.swift in Sources */,
+				184B24142DFDD11700B928A1 /* AdminCategoryDetailViewController.swift in Sources */,
+				1890FDC32DFAE0ED00F23E24 /* AdminAddProductsViewController.swift in Sources */,
+				18B81CB32E155FFE00009395 /* AboutViewController.swift in Sources */,
+				18A931F82E96512D0068588F /* AdminAdduserViewController.swift in Sources */,
 				1834C9C22C5E2EB70069BDA5 /* LoginViewController.swift in Sources */,
-				1834C9CA2C5E74370069BDA5 /* ImageCollectionViewCell.swift in Sources */,
 				1834C9B22C5D38A60069BDA5 /* HomeViewController.swift in Sources */,
-				1834C9D22C5E90250069BDA5 /* ProductDetailViewController.swift in Sources */,
-				18F8071A2C6A1FD6006005F1 /* ConformOrderViewController.swift in Sources */,
-				1834C9DC2C5E9FB80069BDA5 /* AddressViewController.swift in Sources */,
-				1834C9DA2C5E9F120069BDA5 /* ProfileViewController.swift in Sources */,
-				1834C9D42C5E9C570069BDA5 /* CartViewController.swift in Sources */,
-				1834C9D62C5E9C900069BDA5 /* CartTableViewCell.swift in Sources */,
+				18D220C02E02C29300F0D1E1 /* ProfileViewController.swift in Sources */,
+				18D220C12E02C29300F0D1E1 /* OfferBannerCollectionCell.swift in Sources */,
+				18D220C22E02C29300F0D1E1 /* PhoneAuthViewController.swift in Sources */,
+				18D220C32E02C29300F0D1E1 /* OrdersCell.swift in Sources */,
+				18D220C42E02C29300F0D1E1 /* AddressTableViewCell.swift in Sources */,
+				18D220C52E02C29300F0D1E1 /* OrderVerifyViewController.swift in Sources */,
+				185F35542E140C4500271202 /* VendorOrdersViewController.swift in Sources */,
+				18D220C62E02C29300F0D1E1 /* ProductViewController.swift in Sources */,
+				18D220C72E02C29300F0D1E1 /* AddAddressViewController.swift in Sources */,
+				185F35562E140EFF00271202 /* VendorOrderDetailViewController.swift in Sources */,
+				18D220C82E02C29300F0D1E1 /* ImageCollectionViewCell.swift in Sources */,
+				18D220C92E02C29300F0D1E1 /* Category.swift in Sources */,
+				18D220CA2E02C29300F0D1E1 /* EndViewController.swift in Sources */,
+				18D220CB2E02C29300F0D1E1 /* CategoriesCollectionViewCell.swift in Sources */,
+				185C80492E119A07008B6C03 /* VendorStoreInfoPageViewController.swift in Sources */,
+				18D220CC2E02C29300F0D1E1 /* WishListViewController.swift in Sources */,
+				18D220CD2E02C29300F0D1E1 /* RandomProductsCell.swift in Sources */,
+				18D220CE2E02C29300F0D1E1 /* CartViewController.swift in Sources */,
+				18B90F102E125DB5004E58E5 /* VendorStoreRegViewController.swift in Sources */,
+				18F03A082EB5FC2600EE9292 /* ApiConfig.swift in Sources */,
+				18B81CAF2E155C5E00009395 /* FeedbackViewController.swift in Sources */,
+				18B90F122E126693004E58E5 /* VendorBankregViewController.swift in Sources */,
+				18D220D02E02C29300F0D1E1 /* ProductDetailViewController.swift in Sources */,
+				18D220D12E02C29300F0D1E1 /* ProductData.swift in Sources */,
+				18D220D22E02C29300F0D1E1 /* AddressViewViewController.swift in Sources */,
+				18EDB2252E92D1A3002969D9 /* AdminUsersViewController.swift in Sources */,
+				185F35522E140B4E00271202 /* VendorProfileViewController.swift in Sources */,
+				1881ADF32EB7A7DF009FB16E /* VendorPhoneAuthViewController.swift in Sources */,
+				18D220D52E02C29300F0D1E1 /* OrdersData.swift in Sources */,
+				18D220D62E02C29300F0D1E1 /* OrderStatusViiewController.swift in Sources */,
+				18D220D72E02C29300F0D1E1 /* OrdersViewController.swift in Sources */,
+				187A5E522E93BF7000E7BC49 /* VendorSignupViewController.swift in Sources */,
+				18B81CB12E155FB100009395 /* ReferFriendViewController.swift in Sources */,
+				185C80452E1127FE008B6C03 /* AdminLoginViewController.swift in Sources */,
+				18D220DB2E02C29300F0D1E1 /* OrderDetailViewController.swift in Sources */,
+				18B90F142E126784004E58E5 /* VendorBussinessregViewController.swift in Sources */,
+				18D220DC2E02C29300F0D1E1 /* PaymentOptionsViewController.swift in Sources */,
+				1890FDBF2DFADB1000F23E24 /* AdminProductsViewController.swift in Sources */,
+				184B24162DFDD12F00B928A1 /* AdminAddCategoryViewController.swift in Sources */,
 				1834C9C42C5E2F050069BDA5 /* SignupViewController.swift in Sources */,
-				1834C9E02C5EA5610069BDA5 /* OTPViewController.swift in Sources */,
+				18E48DE62E005EC200A773C2 /* AdminSubCategoryViewController.swift in Sources */,
 				1834C9AE2C5D38A60069BDA5 /* AppDelegate.swift in Sources */,
-				1834C9D02C5E80DC0069BDA5 /* ProductTableViewCell.swift in Sources */,
-				1834C9D82C5E9CC20069BDA5 /* CartData.swift in Sources */,
-				1834C9DE2C5EA3C30069BDA5 /* ForgotPasswordViewController.swift in Sources */,
-				1834C9CC2C5E7A9A0069BDA5 /* ProductViewController.swift in Sources */,
+				185C80472E11954B008B6C03 /* VendorLoginViewController.swift in Sources */,
+				1881ADF52EB7AFB3009FB16E /* ForgotPasswordViewController.swift in Sources */,
+				187C5D622E0179DB00036C59 /* VendorDashboardViewController.swift in Sources */,
+				1881ADF72EB7AFE8009FB16E /* VendorForgotPasswordViewController.swift in Sources */,
+				187C5D602E0176F300036C59 /* AdminVendorViewController.swift in Sources */,
+				18CCA1432E03F1D8009BB96D /* VendorAddProductViewController.swift in Sources */,
+				1890FDBD2DFAA36300F23E24 /* AdminDashboardViewController.swift in Sources */,
+				181FCBB92E90DAC600393832 /* Tabbarviewcontroller.swift in Sources */,
 				1834C9B02C5D38A60069BDA5 /* SceneDelegate.swift in Sources */,
-				1834C9E22C5EA8CF0069BDA5 /* NewPasswordViewController.swift in Sources */,
+				18F376C62E938C69004B4EEC /* EditProfileViewController.swift in Sources */,
 				1834C9E42C5F70E30069BDA5 /* LaunchViewController.swift in Sources */,
-				1834C9C82C5E71130069BDA5 /* Category.swift in Sources */,
+				1890FDC12DFADE2A00F23E24 /* AdminProductDetailViewController.swift in Sources */,
+				184B24122DFDD0FB00B928A1 /* AdminCategoryViewController.swift in Sources */,
+				18E48DEA2E0063C200A773C2 /* AdminSubCategoryDetailViewController.swift in Sources */,
+				187C5D642E017D2E00036C59 /* VendorProductViewController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -339,7 +541,7 @@
 				CLANG_WARN_UNREACHABLE_CODE = YES;
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				COPY_PHASE_STRIP = NO;
-				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_USER_SCRIPT_SANDBOXING = YES;
@@ -366,27 +568,38 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_IDENTITY = "Apple Development";
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = 5JKU3QMVM8;
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 201;
+				DEVELOPMENT_TEAM = "";
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Maligaijamaan/Info.plist;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.shopping";
+				INFOPLIST_KEY_NSAppleMusicUsageDescription = Maligaijamaan;
+				INFOPLIST_KEY_NSCameraUsageDescription = "This app requires access to your camera to allow photo or video capture";
+				INFOPLIST_KEY_NSLocationUsageDescription = "This app may use your location to improve user experience and provide location-based services";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "This app requires access to your microphone for recording audio or voice input";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "This app needs access to your photo library to select and upload images";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "This app would like to track your activity across other apps and websites to provide personalized ads and improve your experience";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.Maligaijamaan;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -398,27 +611,38 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = YES;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 201;
 				DEVELOPMENT_TEAM = 5JKU3QMVM8;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Maligaijamaan/Info.plist;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.shopping";
+				INFOPLIST_KEY_NSAppleMusicUsageDescription = Maligaijamaan;
+				INFOPLIST_KEY_NSCameraUsageDescription = "This app requires access to your camera to allow photo or video capture";
+				INFOPLIST_KEY_NSLocationUsageDescription = "This app may use your location to improve user experience and provide location-based services";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "This app requires access to your microphone for recording audio or voice input";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "This app needs access to your photo library to select and upload images";
+				INFOPLIST_KEY_NSUserTrackingUsageDescription = "This app would like to track your activity across other apps and websites to provide personalized ads and improve your experience";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0;
+				MARKETING_VERSION = 1.1;
 				PRODUCT_BUNDLE_IDENTIFIER = com.rdeg.Maligaijamaan;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -447,6 +671,43 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		18B90F092E123325004E58E5 /* XCRemoteSwiftPackageReference "YPImagePicker" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Yummypets/YPImagePicker";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.3.0;
+			};
+		};
+		18BF433F2DF9C3F700D4278A /* XCRemoteSwiftPackageReference "razorpay-pod" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/razorpay/razorpay-pod";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.4.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		18903B102E13C2A70063C981 /* RazorpayCheckout */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 18BF433F2DF9C3F700D4278A /* XCRemoteSwiftPackageReference "razorpay-pod" */;
+			productName = RazorpayCheckout;
+		};
+		18B90F0A2E123325004E58E5 /* YPImagePicker */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 18B90F092E123325004E58E5 /* XCRemoteSwiftPackageReference "YPImagePicker" */;
+			productName = YPImagePicker;
+		};
+		18BF43402DF9C3F700D4278A /* RazorpayCheckout */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 18BF433F2DF9C3F700D4278A /* XCRemoteSwiftPackageReference "razorpay-pod" */;
+			productName = RazorpayCheckout;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 1834C9A22C5D38A60069BDA5 /* Project object */;
 }
